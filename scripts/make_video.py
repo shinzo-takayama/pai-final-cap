@@ -421,7 +421,7 @@ def build(out_mp4: Path, work: Path) -> None:
     y = c.bullets(MARGIN, y + 90, [
         "①②で積むは 1/10 → 5〜6/10 に上がったが、ナット・受け渡しはほぼ 0 のまま。大規模モデルとの差は大きい",
     ], 36)
-    c.text((MARGIN, y + 40), "コード・設定・結果: github.com/Shinzo0821/pai-final-cap", 40, fill=SUB)
+    c.text((MARGIN, y + 40), "コード・設定・結果: github.com/shinzo-takayama/pai-final-cap", 40, fill=SUB)
     segs.append(still(c.save(seg("summary.png")), 12, seg("summary.mp4")))
 
     # つなぐ（無音の音声トラックを付ける）

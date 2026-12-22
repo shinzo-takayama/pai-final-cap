@@ -3,7 +3,7 @@
 
 PAI 応用編1 最終課題 レポート
 
-コード・設定・結果: github.com/Shinzo0821/pai-final-cap
+コード・設定・結果: github.com/shinzo-takayama/pai-final-cap
 （このレポートの数字は、すべて `scripts/make_report.py` が `results/` と `cloud_runs/` の CSV から計算して差し込んだもの。表と図は `report/tables/` と `report/figs/` にある）
 
 ### 要旨
